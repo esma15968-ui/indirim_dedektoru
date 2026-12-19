@@ -1,0 +1,1 @@
+# indirim_dedektoru
