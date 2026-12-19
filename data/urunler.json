@@ -1,0 +1,23 @@
+[
+  {
+    "ad": "Zeytinyagi 1L",
+    "magaza": "Market A",
+    "normal_fiyat": 400,
+    "etiket_fiyati": 120,
+    "gecmis_fiyatlar": [180, 190, 185, 200]
+  },
+  {
+    "ad": "Cay 1KG",
+    "magaza": "Market B",
+    "normal_fiyat": 250,
+    "etiket_fiyati": 175,
+    "gecmis_fiyatlar": [190, 195, 188, 192]
+  },
+  {
+    "ad": "Makarna 500G",
+    "magaza": "Market C",
+    "normal_fiyat": 30,
+    "etiket_fiyati": 20,
+    "gecmis_fiyatlar": [22, 23]
+  }
+]

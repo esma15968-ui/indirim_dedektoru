@@ -1,0 +1,11 @@
+=== GERCEK INDIRIM DEDEKTORU - ANALIZ RAPORU ===
+Toplam Gecerli Urun : 3
+Gercek Indirim      : 0
+Supheli             : 2
+Sahte Indirim       : 1
+Ortalama Suphe Skor : 56.67
+Hatali/Atlanan Kayit: 0
+--------------------------------------------------
+1. Makarna 500G (Market C) | Skor: 65 | Karar: Sahte Indirim | Etiket Ind.: %33.33 | Gercek Ind.: %9.09 | Sisme: %33.33
+2. Zeytinyagi 1L (Market A) | Skor: 55 | Karar: Supheli | Etiket Ind.: %70.0 | Gercek Ind.: %33.33 | Sisme: %111.92
+3. Cay 1KG (Market B) | Skor: 50 | Karar: Supheli | Etiket Ind.: %30.0 | Gercek Ind.: %6.91 | Sisme: %30.72
